@@ -1,0 +1,9 @@
+n8n-client-onboarding-automation/
+├── README.md
+└── docs/
+    └── images/
+        ├── 1_thumbnail.png
+        ├── 2_workflow.png
+        ├── 3_notion_crm.png
+        ├── 4_welcome_email.png
+        └── 5_before_after.png
