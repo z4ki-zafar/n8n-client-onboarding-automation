@@ -63,5 +63,5 @@ flowchart LR
 
 The workflow template is private, but I can set up and customize this entire onboarding system for your team — using **Notion or Google Sheets**, your own form fields, task deadlines, Slack workspace, and branded email copy.
 
-- **Hire me on Fiverr:** [View My Client Onboarding Gig]([https://www.fiverr.com/s/xrE8pmX])
+- **Fiverr:** [@mhammadzaki](https://www.fiverr.com/s/qbjZPvX)
 - **Linkedin:** [Zaki Zafar](www.linkedin.com/in/zaki-zafar-799ab0456)
